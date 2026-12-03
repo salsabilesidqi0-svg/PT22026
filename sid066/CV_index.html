@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alex Morgan - Software Developer CV</title>
+  <style>
+    :root {
+      --ink: #1b2b2a;
+      --teal: #134e4a;
+      --mist: #eef4f3;
+      --line: #c9d9d6;
+      --amber: #d99a1e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--mist);
+      line-height: 1.6;
+    }
+    .page {
+      max-width: 960px;
+      margin: 24px auto;
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      background: #fff;
+      border: 1px solid var(--line);
+    }
+    aside {
+      background: var(--teal);
+      color: #fff;
+      padding: 32px 24px;
+    }
+    aside h1 { font-size: 1.7rem; margin: 0 0 4px; line-height: 1.2; }
+    aside .title { color: var(--amber); font-weight: 600; margin: 0 0 24px; }
+    aside h2 {
+      font-size: 1rem;
+      margin: 24px 0 8px;
+      border-bottom: 1px solid rgba(255,255,255,.3);
+      padding-bottom: 4px;
+    }
+    aside ul { list-style: none; margin: 0; padding: 0; }
+    aside li { margin-bottom: 6px; }
+    aside a { color: #fff; }
+    main { padding: 32px; }
+    main h2 {
+      font-family: Georgia, serif;
+      color: var(--teal);
+      font-size: 1.4rem;
+      margin: 0 0 12px;
+      border-bottom: 2px solid var(--amber);
+      padding-bottom: 4px;
+    }
+    section { margin-bottom: 28px; }
+    .item { margin-bottom: 16px; }
+    .item h3 { margin: 0; font-size: 1.05rem; }
+    .item .meta { margin: 0; color: #4d625f; font-size: .9rem; }
+    .item p, .item ul { margin: 6px 0 0; }
+    .item ul { padding-left: 20px; }
+    @media (max-width: 700px) {
+      .page { grid-template-columns: 1fr; margin: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <aside>
+      <h1>Alex Morgan</h1>
+      <p class="title">Junior Software Developer</p>
+
+      <h2>Contact</h2>
+      <ul>
+        <li>Email: <a href="mailto:alex.morgan@example.com">alex.morgan@example.com</a></li>
+        <li>Phone: +00 000 000 0000</li>
+        <li>Location: Example City, Exampleland</li>
+        <li>Portfolio: www.example.com/alex</li>
+      </ul>
+
+      <h2>Technical Skills</h2>
+      <ul>
+        <li>Languages: Python, JavaScript, Java, SQL</li>
+        <li>Web: HTML, CSS, React, Flask</li>
+        <li>Databases: MySQL, SQLite</li>
+        <li>Tools: Git, GitHub, VS Code, Linux</li>
+      </ul>
+
+      <h2>Languages</h2>
+      <ul>
+        <li>English (fluent)</li>
+        <li>Spanish (intermediate)</li>
+      </ul>
+    </aside>
+
+    <main>
+      <section>
+        <h2>Profile</h2>
+        <p>
+          Curious and organized software developer with a strong interest in
+          web applications and data. I enjoy turning small ideas into working
+          tools, writing clean code, and learning from teammates.
+        </p>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="item">
+          <h3>B.Sc. in Software Engineering</h3>
+          <p class="meta">Northfield University, Exampleland | 2022 - 2026</p>
+          <p>Focus: databases, web development, and software testing.</p>
+        </div>
+        <div class="item">
+          <h3>High School Diploma, Science Track</h3>
+          <p class="meta">Riverside High School, Exampleland | 2019 - 2022</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Projects</h2>
+        <div class="item">
+          <h3>Campus Book Exchange</h3>
+          <p class="meta">Web app | 2025</p>
+          <ul>
+            <li>Built a site where students list and swap used textbooks.</li>
+            <li>Used Flask and MySQL for the back end.</li>
+            <li>Added search and filter by course code.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <h3>Spam Message Checker</h3>
+          <p class="meta">Python project | 2026</p>
+          <ul>
+            <li>Trained a simple model to label text messages as spam or not spam.</li>
+            <li>Cleaned the data and compared two methods.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Work Experience</h2>
+        <div class="item">
+          <h3>Software Intern</h3>
+          <p class="meta">BrightLeaf Technologies | Summer 2025</p>
+          <ul>
+            <li>Fixed bugs in the company's customer dashboard.</li>
+            <li>Wrote SQL queries for weekly reports.</li>
+            <li>Took part in daily team meetings and code reviews.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <h3>Student Lab Assistant</h3>
+          <p class="meta">Northfield University Computer Lab | 2023 - 2025</p>
+          <ul>
+            <li>Helped first-year students with programming exercises.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+  </div>
+</body>
+</html>
